@@ -1,0 +1,61 @@
+# Laboratoriomecanicadesuelos — Concepción
+
+> Geotechnical engineering services in Concepción, Chile.
+
+## Services
+- [Aislacion Sismica](https://concepcion.laboratoriomecanicadesuelos.com/aislacion-sismica/)
+- [Anclajes](https://concepcion.laboratoriomecanicadesuelos.com/anclajes/)
+- [Calicatas](https://concepcion.laboratoriomecanicadesuelos.com/calicatas/)
+- [Calicatas Exploratorias](https://concepcion.laboratoriomecanicadesuelos.com/calicatas-exploratorias/)
+- [Cbr Vial](https://concepcion.laboratoriomecanicadesuelos.com/cbr-vial/)
+- [Cimentaciones](https://concepcion.laboratoriomecanicadesuelos.com/cimentaciones/)
+- [Cimentaciones Superficiales](https://concepcion.laboratoriomecanicadesuelos.com/cimentaciones-superficiales/)
+- [Columnas Grava](https://concepcion.laboratoriomecanicadesuelos.com/columnas-grava/)
+- [Densidad Cono Arena](https://concepcion.laboratoriomecanicadesuelos.com/densidad-cono-arena/)
+- [Ensayo Cpt](https://concepcion.laboratoriomecanicadesuelos.com/ensayo-cpt/)
+- [Ensayo Triaxial](https://concepcion.laboratoriomecanicadesuelos.com/ensayo-triaxial/)
+- [Ensayos Proctor](https://concepcion.laboratoriomecanicadesuelos.com/ensayos-proctor/)
+- [Estabilidad Taludes](https://concepcion.laboratoriomecanicadesuelos.com/estabilidad-taludes/)
+- [Excavaciones Profundas](https://concepcion.laboratoriomecanicadesuelos.com/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://concepcion.laboratoriomecanicadesuelos.com/excavaciones-subterraneo/)
+- [Exploracion](https://concepcion.laboratoriomecanicadesuelos.com/exploracion/)
+- [Geofisica](https://concepcion.laboratoriomecanicadesuelos.com/geofisica/)
+- [Geotecnia Vial](https://concepcion.laboratoriomecanicadesuelos.com/geotecnia-vial/)
+- [Granulometria](https://concepcion.laboratoriomecanicadesuelos.com/granulometria/)
+- [Grouting](https://concepcion.laboratoriomecanicadesuelos.com/grouting/)
+- [Inyecciones](https://concepcion.laboratoriomecanicadesuelos.com/inyecciones/)
+- [Laboratorio In Situ](https://concepcion.laboratoriomecanicadesuelos.com/laboratorio-in-situ/)
+- [Laboratorio Lab](https://concepcion.laboratoriomecanicadesuelos.com/laboratorio-lab/)
+- [Licuefaccion](https://concepcion.laboratoriomecanicadesuelos.com/licuefaccion/)
+- [Limites Atterberg](https://concepcion.laboratoriomecanicadesuelos.com/limites-atterberg/)
+- [Losas Fundacion](https://concepcion.laboratoriomecanicadesuelos.com/losas-fundacion/)
+- [Masw](https://concepcion.laboratoriomecanicadesuelos.com/masw/)
+- [Masw Vs30](https://concepcion.laboratoriomecanicadesuelos.com/masw-vs30/)
+- [Mejoramiento](https://concepcion.laboratoriomecanicadesuelos.com/mejoramiento/)
+- [Microzonificacion Sismica](https://concepcion.laboratoriomecanicadesuelos.com/microzonificacion-sismica/)
+- [Monitoreo Excavaciones](https://concepcion.laboratoriomecanicadesuelos.com/monitoreo-excavaciones/)
+- [Muros Contencion](https://concepcion.laboratoriomecanicadesuelos.com/muros-contencion/)
+- [Pavimento Flexible](https://concepcion.laboratoriomecanicadesuelos.com/pavimento-flexible/)
+- [Pavimento Rigido](https://concepcion.laboratoriomecanicadesuelos.com/pavimento-rigido/)
+- [Permeabilidad Campo](https://concepcion.laboratoriomecanicadesuelos.com/permeabilidad-campo/)
+- [Permeabilidad In Situ](https://concepcion.laboratoriomecanicadesuelos.com/permeabilidad-in-situ/)
+- [Pilotes](https://concepcion.laboratoriomecanicadesuelos.com/pilotes/)
+- [Placa De Carga](https://concepcion.laboratoriomecanicadesuelos.com/placa-de-carga/)
+- [Refraccion Sismica](https://concepcion.laboratoriomecanicadesuelos.com/refraccion-sismica/)
+- [Resistividad](https://concepcion.laboratoriomecanicadesuelos.com/resistividad/)
+- [Resistividad Electrica Sev](https://concepcion.laboratoriomecanicadesuelos.com/resistividad-electrica-sev/)
+- [Sismica](https://concepcion.laboratoriomecanicadesuelos.com/sismica/)
+- [Sondajes Spt](https://concepcion.laboratoriomecanicadesuelos.com/sondajes-spt/)
+- [Taludes](https://concepcion.laboratoriomecanicadesuelos.com/taludes/)
+- [Tomografia Sismica](https://concepcion.laboratoriomecanicadesuelos.com/tomografia-sismica/)
+- [Triaxial](https://concepcion.laboratoriomecanicadesuelos.com/triaxial/)
+- [Tuneles Suelo Blando](https://concepcion.laboratoriomecanicadesuelos.com/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://concepcion.laboratoriomecanicadesuelos.com/vibrocompactacion/)
+- [Zapatas](https://concepcion.laboratoriomecanicadesuelos.com/zapatas/)
+
+## Contact
+- Website: https://concepcion.laboratoriomecanicadesuelos.com/
+
+## About
+This site provides geotechnical engineering services in Concepción, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
